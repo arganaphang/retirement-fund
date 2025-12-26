@@ -17,7 +17,6 @@ import {
 import { ChevronsUpDown } from "lucide-react";
 import { formatRupiah } from "@/lib/utils";
 import { calculateFullRetirementPlan } from "@/lib/calculator";
-import { Button } from "@/components/ui/button";
 import { useRetirementState } from "./url-state";
 
 export default function SectionResult() {
@@ -58,17 +57,11 @@ export default function SectionResult() {
       </Card>
       <Card className="w-full shadow-none ring-0">
         <Section title="Detail Monthly Saving per Year">
-          <Collapsible className="w-full">
-            <CollapsibleTrigger className="w-full cursor-pointer">
-              <div className="w-full flex justify-between items-center mb-8 px-2">
-                <span className="text-xs">
-                  A list of your saving Schedules.
-                </span>
-                <Button variant="ghost" size="icon" className="size-8">
-                  <ChevronsUpDown />
-                  <span className="sr-only">Toggle</span>
-                </Button>
-              </div>
+          <Collapsible className="w-full" defaultOpen={false}>
+            <CollapsibleTrigger className="w-full cursor-pointer rounded-md hover:bg-muted flex justify-between items-center px-2 py-4 transition-colors">
+              <span className="text-xs">A list of your saving Schedules.</span>
+              <ChevronsUpDown className="size-4" />
+              <span className="sr-only">Toggle</span>
             </CollapsibleTrigger>
             <CollapsibleContent>
               <Table>
