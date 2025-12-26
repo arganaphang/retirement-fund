@@ -1,0 +1,5 @@
+- [ ] Transalations
+- [ ] Currency
+- [ ] PWA testing
+- [ ] Form Validation
+- [ ] FAQ
